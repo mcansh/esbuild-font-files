@@ -122,7 +122,6 @@ function bundleCssPlugin() {
           {
             ...buildOptions,
             minifySyntax: false,
-            incremental: false,
             splitting: false,
             sourcemap: false,
             write: false,
